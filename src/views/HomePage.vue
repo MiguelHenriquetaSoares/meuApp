@@ -2,7 +2,7 @@
   <IonPage>
     <IonHeader>
       <IonToolbar>
-        <IonTitle>Lista de Tarefas</IonTitle>
+        <IonTitle>Lista de Tarefas App</IonTitle>
       </IonToolbar>
     </IonHeader>
 
